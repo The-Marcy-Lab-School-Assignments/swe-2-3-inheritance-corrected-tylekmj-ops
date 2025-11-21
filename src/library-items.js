@@ -1,20 +1,12 @@
 /* eslint-disable max-classes-per-file */
 
-class LibraryItem {
+class LibraryItem {}
 
-}
+class Book {}
 
-class Book {
+class DVD {}
 
-}
-
-class DVD {
-
-}
-
-class Magazine {
-
-}
+class Magazine {}
 
 module.exports = {
   LibraryItem,
