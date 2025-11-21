@@ -1,6 +1,7 @@
 # Short Responses
 
 For this short response assignment, aim to write a response with the following qualities (your instructor will give you feedback on these areas):
+
 - [] Addresses all parts of the prompt
 - [] Accurately uses relevant technical terminology
 - [] Is free of grammar and spelling mistakes (double check with grammarly!)
@@ -15,7 +16,7 @@ In your own words, define what **inheritance** is in object-oriented programming
 
 ## Response 1
 
----
+**Inheritance** is one of the 4 pillars of object oriented programming in javascript. The purpose of Inheritance is to share behaviors (such as methods or properties) between different classes in order to reduce repetition in your code. With Inheritance, you'd no longer have to define the same things you already had in your code and you could instead reference that one method or property that'd already been defined previously using inheritance
 
 ## Prompt 2
 
@@ -23,15 +24,21 @@ Consider these classes:
 
 ```js
 class Animal {
-  eat() { return "eating"; }
+  eat() {
+    return "eating";
+  }
 }
 
 class Dog extends Animal {
-  bark() { return "woof"; }
+  bark() {
+    return "woof";
+  }
 }
 
 class Puppy extends Dog {
-  play() { return "playing"; }
+  play() {
+    return "playing";
+  }
 }
 
 const rex = new Puppy();
@@ -41,7 +48,7 @@ Explain what happens when `rex.eat()` is invoked. In your answer, describe the r
 
 ## Response 3
 
---- 
+---
 
 ## Prompt 3
 
@@ -63,7 +70,7 @@ class Manager extends Employee {
     // YOUR CODE HERE
   }
   getDetails() {
-    // YOUR CODE HERE - should include both the Employee details 
+    // YOUR CODE HERE - should include both the Employee details
     // AND the department info
   }
 }
